@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dash Organic & Livestock Market</title>
+    <meta name="description" content="Dash Organic & Livestock Market in Mohanala, Odisha offers live poultry, goats, fresh fish, dairy and organic vegetables direct from the farm.">
+    <meta name="keywords" content="livestock market Odisha, poultry farm Mohanala, goat farm Odisha, fresh fish farm, organic vegetables Mohanala, Dash Organic">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Dash Organic & Livestock Market">
+    <meta property="og:description" content="Farm direct poultry, goat, fish, dairy and organic vegetables from Mohanala, Odisha.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1200&q=80">
+    <meta name="twitter:card" content="summary_large_image">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/styles.css">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Dash Organic & Livestock Market",
+        "description": "Farm direct livestock and organic products from Mohanala, Odisha.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Mohanala",
+            "addressRegion": "Odisha",
+            "postalCode": "757086",
+            "addressCountry": "IN"
+        },
+        "areaServed": "Odisha",
+        "url": "https://example.com/",
+        "sameAs": []
+    }
+    </script>
+</head>
+<body data-page="home">
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+    <div class="container">
+        <a class="navbar-brand" href="index.html"><span class="brand-mark">D</span> Dash Organic</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav mx-auto">
+                <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="poultry.html">Poultry</a></li>
+                <li class="nav-item"><a class="nav-link" href="fish.html">Fish</a></li>
+                <li class="nav-item"><a class="nav-link" href="goat.html">Goat</a></li>
+                <li class="nav-item"><a class="nav-link" href="dairy.html">Dairy</a></li>
+                <li class="nav-item"><a class="nav-link" href="vegetables.html">Vegetables</a></li>
+            </ul>
+            <div class="d-flex align-items-center gap-3">
+                <input class="search-input" id="searchInput" type="text" placeholder="Search products">
+                <a href="cart.html" class="cart-btn text-decoration-none">Cart (0)</a>
+                <a href="admin.html" class="login-btn text-decoration-none">Admin</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<section class="hero-section">
+    <div class="container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <span class="hero-tag">Mohanala, Odisha - Farm Direct Marketplace</span>
+                <h1>Buy Premium Livestock Direct From Our Farm</h1>
+                <p class="hero-desc">Browse live poultry stock, fresh fish, goats, dairy, mushrooms and organic vegetables with updated price and availability.</p>
+                <div class="hero-buttons">
+                    <a href="#categories" class="btn btn-success btn-lg">View Categories</a>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Mohanala+Odisha+757086" target="_blank" class="btn btn-outline-success btn-lg">Visit Farm</a>
+                </div>
+                <div class="hero-price-box">
+                    <div><h6>Live Products</h6><span id="liveCount">0</span></div>
+                    <div><h6>Farm Categories</h6><span>5</span></div>
+                    <div><h6>Cart Ready</h6><span id="cartMiniCount">0</span></div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <img class="hero-img" src="https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=1200&q=80" alt="Farm livestock">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="categories-section py-5" id="categories">
+    <div class="container">
+        <div class="section-title text-center mb-5">
+            <span>OUR CATEGORIES</span>
+            <h2>Shop By Category</h2>
+            <p>Each category has its own page so poultry, fish, goat, dairy and vegetables stay separate.</p>
+        </div>
+        <div class="row g-4" id="categoryGrid"></div>
+    </div>
+</section>
+
+<section class="container py-5" id="products">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2>Featured Live Products</h2>
+        <a href="poultry.html" class="btn btn-outline-success">View Poultry</a>
+    </div>
+    <div class="row g-4" id="featuredGrid"></div>
+</section>
+
+<section class="why-us py-5">
+    <div class="container">
+        <div class="text-center mb-5"><span class="section-tag">WHY CHOOSE US</span><h2>Trusted Farm Marketplace</h2></div>
+        <div class="row g-4">
+            <div class="col-md-3"><div class="feature-card"><h5>Farm Direct</h5><p>Products directly from our farm without middlemen.</p></div></div>
+            <div class="col-md-3"><div class="feature-card"><h5>Live Stock Updates</h5><p>Admin can update stock, price and availability every day.</p></div></div>
+            <div class="col-md-3"><div class="feature-card"><h5>Fair Pricing</h5><p>Clear pricing for birds, goats, fish and farm products.</p></div></div>
+            <div class="col-md-3"><div class="feature-card"><h5>Local Farm</h5><p>Serving customers from Mohanala, Odisha.</p></div></div>
+        </div>
+    </div>
+</section>
+
+<footer class="footer"><div class="container"><h4>Dash Organic & Livestock Market</h4><p>Premium poultry breeds - Fresh fish - Healthy goats - Organic farm products</p></div></footer>
+<script src="assets/app.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

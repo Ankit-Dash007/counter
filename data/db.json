@@ -1,0 +1,95 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Parrot Beak Long-Tail",
+      "price": 12500,
+      "category": "Poultry",
+      "stock": 7,
+      "image": "https://images.unsplash.com/photo-1563281577-a7be47e20db9?auto=format&fit=crop&w=900&q=80",
+      "description": "Premium long-tail fighter bird."
+    },
+    {
+      "id": 2,
+      "name": "Black Skin Fighter",
+      "price": 8000,
+      "category": "Poultry",
+      "stock": 12,
+      "image": "https://images.unsplash.com/photo-1564473185935-58113cba1e80?auto=format&fit=crop&w=900&q=80",
+      "description": "Healthy breed with strong body shape."
+    },
+    {
+      "id": 3,
+      "name": "Country Chicken",
+      "price": 950,
+      "category": "Poultry",
+      "stock": 45,
+      "image": "https://images.unsplash.com/photo-1598965402089-897ce52e8355?auto=format&fit=crop&w=900&q=80",
+      "description": "Farm raised country chicken."
+    },
+    {
+      "id": 4,
+      "name": "Rohu Fish",
+      "price": 220,
+      "category": "Fish",
+      "stock": 80,
+      "image": "https://images.unsplash.com/photo-1510130387422-82bed34b37e9?auto=format&fit=crop&w=900&q=80",
+      "description": "Fresh farm Rohu, price per kg."
+    },
+    {
+      "id": 5,
+      "name": "Catla Fish",
+      "price": 260,
+      "category": "Fish",
+      "stock": 60,
+      "image": "https://images.unsplash.com/photo-1534043464124-3be32fe000c9?auto=format&fit=crop&w=900&q=80",
+      "description": "Fresh Catla fish, price per kg."
+    },
+    {
+      "id": 6,
+      "name": "Healthy Goat",
+      "price": 8500,
+      "category": "Goat",
+      "stock": 9,
+      "image": "https://images.unsplash.com/photo-1524024973431-2ad916746881?auto=format&fit=crop&w=900&q=80",
+      "description": "Naturally raised healthy goat."
+    },
+    {
+      "id": 7,
+      "name": "Premium Khasi Goat",
+      "price": 12500,
+      "category": "Goat",
+      "stock": 4,
+      "image": "https://images.unsplash.com/photo-1555696958-c5049b866f6f?auto=format&fit=crop&w=900&q=80",
+      "description": "Premium goat for serious buyers."
+    },
+    {
+      "id": 8,
+      "name": "Fresh Farm Milk",
+      "price": 60,
+      "category": "Dairy",
+      "stock": 120,
+      "image": "https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=900&q=80",
+      "description": "Fresh milk, price per litre."
+    },
+    {
+      "id": 9,
+      "name": "Organic Vegetable Basket",
+      "price": 180,
+      "category": "Vegetables",
+      "stock": 35,
+      "image": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=900&q=80",
+      "description": "Seasonal vegetable basket."
+    },
+    {
+      "id": 10,
+      "name": "Fresh Tomato",
+      "price": 45,
+      "category": "Vegetables",
+      "stock": 70,
+      "image": "https://images.unsplash.com/photo-1592924357228-91a4daadcfea?auto=format&fit=crop&w=900&q=80",
+      "description": "Fresh farm tomato, price per kg."
+    }
+  ],
+  "orders": []
+}

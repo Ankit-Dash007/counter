@@ -1,0 +1,17 @@
+{
+  "name": "dash-livestock-market",
+  "version": "1.0.0",
+  "description": "Farm livestock marketplace website with Node backend and JSON database.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "livestock",
+    "farm",
+    "marketplace",
+    "node"
+  ],
+  "author": "Dash Organic",
+  "license": "MIT"
+}
